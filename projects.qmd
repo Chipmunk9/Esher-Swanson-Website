@@ -15,14 +15,14 @@ Forage Fish are important prey for many organisms because they connect
 and disperse energy across food webs. Higher availability of energy
 dense forage fish is correlated with higher ecosystem productivity and
 resilience to ecosystem stressors such as warming. This study collects
-forage fish samples from several sources: seine surveys, dropped prey items at White
-Island's tern colony, and directly from the stomach contents of striped
-bass (*Morone saxatilis*) and Atlantic cod (*Gadus morhua*). Samples are
-dried, homogenized, and pressed into pellets. These pellets are then
-combusted using a bomb calorimeter to learn how much energy is contained
-in one gram of sample. Prey species with a higher energy density have
-higher value to predators, so changes in prey energetics can alter
-predator foraging effort and food webs.
+forage fish samples from several sources: seine surveys, dropped prey
+items at White Island's tern colony, and directly from the stomach
+contents of striped bass (*Morone saxatilis*) and Atlantic cod (*Gadus
+morhua*). Samples are dried, homogenized, and pressed into pellets.
+These pellets are then combusted using a bomb calorimeter to learn how
+much energy is contained in one gram of sample. Prey species with a
+higher energy density have higher value to predators, so changes in prey
+energetics can alter predator foraging effort and food webs.
 
 ![](images/RARGOM26%20ED%20Poster%20Final%206.pdf)
 
@@ -40,6 +40,8 @@ predators are eating. Data on prey energetics from project 1 will be
 coupled with data on prey species abundance from this study to gain a
 better picture of diet quality.
 
+![](images/IMG_7483.jpeg){fig-align="center" width="429"}
+
 ### 3. Rainbow smelt (*Osmerus mordax*) Aging
 
 Contributors: Esher Swanson, Matt Scott, Shae Shandroff, Trevor
@@ -54,7 +56,11 @@ fish scale samples. I clean and age these scales in an effort to assign
 each fish and its morphometric data to a yearly cohort. Understanding
 which yearly cohorts had higher growth and survival can then allow us to
 plot these data alongside environmental data and identify the
-environmental factors that affect smelt population success.
+environmental factors that affect smelt population success. The scale
+below is from a two-year-old male tagged in the Penobscott River
+(Maine).
+
+![](images/IMG_7887.jpeg){fig-align="center" width="532"}
 
 ## Dr. Karolina Kwasek's Aquaculture Lab
 
@@ -72,6 +78,8 @@ images of silt and addition of vegetation improves zebrafish growth and
 survival. Zebrafish are essentially the lab rats of the sea so any
 improvement in culturing practices could benefit several industries
 using zebrafish as a model organism.
+
+![](images/IMG_8142.jpeg){fig-align="center" width="338"}
 
 ### Replacing Rotifers (*Brachionus plicatilis*) with Decapsulated *Artemia* as a Means of Improving Current Zebrafish (*Danio rerio*) Culture Practices
 
@@ -93,20 +101,28 @@ Peer reviewed publication coming soon!
 Research brief
 [here!](https://www.unh.edu/inquiryjournal/blog/2025/11/playing-sea-monkeys-examination-use-decapsulated-artemia-means-improving-current-zebrafish-culture)
 
+![](images/IMG_6355.jpeg){fig-align="center" width="408"}
+
 ## Upcoming Projects
 
-### Development of Scallop Aquaculture 
+### Development of Scallop Aquaculture
 
-Contributors: Esher Swanson, Lyla Tulloch, Kaitlyn Ilacqua, Emily Kumph, Michael Coogan, Michael Doherty, David Fredrikkson
+Contributors: Esher Swanson, Lyla Tulloch, Kaitlyn Ilacqua, Emily Kumph,
+Michael Coogan, Michael Doherty, David Fredrikkson
 
-We will study methods of optimizing sustainable scallop farming in the Gulf of Maine using marine-mammal-safe equipment and create a potential business model.
+We will study methods of optimizing sustainable scallop farming in the
+Gulf of Maine using marine-mammal-safe equipment and create a potential
+business model.
 
 ## Other Relevant Work
 
 ### Gear Deployment with Dr. Michelle Fournet's Marine Bioacoustics and Behavior Lab at UNH
 
-I assist the lab as extra field hands with seal surveys and hydrophone checks.
+I assist the lab as extra field hands with seal surveys and hydrophone
+checks.
 
 ### Surfrider Foundation: Blue Water Task Force
 
-I work with UNH's Surfrider Chapter to collect ocean water samples and test them for harmful enterococci bacteria at UNH's Jackson Estuarine Laboratory. 
+I work with UNH's Surfrider Chapter to collect ocean water samples and
+test them for harmful enterococci bacteria at UNH's Jackson Estuarine
+Laboratory.
