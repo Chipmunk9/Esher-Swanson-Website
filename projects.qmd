@@ -24,7 +24,7 @@ much energy is contained in one gram of sample. Prey species with a
 higher energy density have higher value to predators, so changes in prey
 energetics can alter predator foraging effort and food webs.
 
-![](images/RARGOM26%20ED%20Poster%20Final%206.pdf)
+![](images/RARGOM26%20ED%20Poster%20Final%206.pdf){fig-align="center"}
 
 ### 2. Stomach Contents of Striped Bass (*Morone saxatilis*) and Atlantic Cod (*Gadus morhua*)
 
