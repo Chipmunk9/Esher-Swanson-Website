@@ -9,7 +9,7 @@ editor:
 
 ### 1. Forage Fish Energy Density
 
-Contributors: E Swanson, Kimberly A. Lato, Nathan B. Furey
+Contributors: Esher Swanson, Kimberly A. Lato, Nathan B. Furey
 
 Forage Fish are important prey for many organisms because they connect
 and disperse energy across food webs. Higher availability of energy
