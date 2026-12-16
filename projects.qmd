@@ -103,9 +103,15 @@ Research brief
 
 ![](images/IMG_6355.jpeg){fig-align="center" width="408"}
 
+## Dr. Michelle Fournet's Marine Bioacoustics and Behavior Lab
+
+Contributors: Esher Swanson, Cailin Mackinnon, Jill Munger, Dr. Michelle Fournet
+
+Harbor porpoises live in coastal habitats making them susceptible to anthropogenic disturbances such as boats. Their shy behavior causes them to often go undetected preventing humans from knowing how big of an impact our actions are having on this species. Because they are protected under the Marine Mammal Protection Act (MMPA), entities like the United States Navy are interested in learning more about harbor porpoise activity to ensure they are complying with the MMPA. I am completing an independent study using passive acoustics to investigate potential porpoise presence around Badger Island while also looking for potential interactions with boats. 
+
 ## Upcoming Projects
 
-### Development of Scallop Aquaculture
+### Development of Scallop Aquaculture (Starts January 2027)
 
 Contributors: Esher Swanson, Lyla Tulloch, Kaitlyn Ilacqua, Emily Kumph,
 Michael Coogan, Michael Doherty, David Fredrikkson
